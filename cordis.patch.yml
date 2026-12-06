@@ -1,0 +1,4 @@
+- insert:
+    - id: qr-desktop
+      name: 'dsh-plugin-qr-desktop'
+      config: {}

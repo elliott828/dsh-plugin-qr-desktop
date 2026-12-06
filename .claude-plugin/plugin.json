@@ -1,0 +1,10 @@
+{
+  "name": "qr-desktop",
+  "description": "Read QR codes and barcodes from image files, and diagnose Windows launcher blocks (Smart App Control, WDAC).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Joe"
+  },
+  "license": "MIT",
+  "keywords": ["qr", "barcode", "screenshot", "windows", "smart-app-control"]
+}

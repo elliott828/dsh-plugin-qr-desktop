@@ -1,0 +1,6 @@
+{
+  "name": "qr-desktop",
+  "version": "1.0.0",
+  "description": "Read QR codes and barcodes from image files, and diagnose Windows launcher blocks.",
+  "skills": "./skills/"
+}

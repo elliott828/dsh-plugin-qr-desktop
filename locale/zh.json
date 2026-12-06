@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "二维码识别",
+    "description": "从图片文件里读出二维码与条码内容，并诊断 Windows 启动器被拦截的问题。",
+    "detail": "docs/DETAIL.md"
+  }
+}

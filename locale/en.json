@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QR code scanner",
+    "description": "Reads QR codes and barcodes out of image files, and diagnoses Windows launcher blocks.",
+    "detail": "docs/DETAIL.md"
+  }
+}

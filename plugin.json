@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qr-desktop",
+  "version": "1.0.0",
+  "description": "Read QR codes and barcodes from image files, and diagnose Windows launcher blocks.",
+  "license": "MIT",
+  "skills": "./skills/"
+}
