@@ -69,6 +69,25 @@ Plugins → **Add plugin** → select this directory. DSH reads `package.json` �
 
 Skill text is read from `skills/` on every catalog refresh, so editing a `SKILL.md` takes effect without reinstalling the bundle. For the plugin market, the only requirement is the `dsh.bundle` field plus `engines.dsh`, both present here; a market index is a separate JSON file, not part of this package.
 
+## Published
+
+| | |
+|---|---|
+| Repository | https://github.com/elliott828/dsh-plugin-qr-desktop |
+| Market index | https://raw.githubusercontent.com/elliott828/dsh-plugin-qr-desktop/main/market/index.json |
+| Source type | `git`, pinned to a commit (no npm account involved) |
+
+Add the index in DSH under **Plugins → Experimental plugins → Custom plugin indexes**, then install the entry from the **Discover** tab. The index pins `source.commit`, so pushing new commits is not enough — the index has to be regenerated:
+
+```
+python tools/prepare_publish.py     # rebuild publish/ from plugin/
+cd publish && git add -A && git commit -m "release: 1.0.1" && git push
+python tools/make_market_index.py   # re-pin the index to the new commit
+cd publish && git add -A && git commit -m "market: re-pin" && git push
+```
+
+Bump `version` in both `plugin/package.json` and the `versions[]` entry when the change is user-visible.
+
 ## Frontmatter discipline
 
 Both `SKILL.md` files carry only `name` and `description` — the intersection of all three hosts:
