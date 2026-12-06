@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "title": {
+    "en": "elliott828 plugins",
+    "zh": "elliott828 的插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-qr-desktop",
+      "title": "QR code scanner",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796550391,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/elliott828/dsh-plugin-qr-desktop.git",
+            "commit": "6f823d5d5fe1500abc573450803b8974ef2e8026"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
