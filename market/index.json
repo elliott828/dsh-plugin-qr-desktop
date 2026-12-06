@@ -11,11 +11,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796550391,
+          "publishTimestamp": 1796550427,
           "source": {
             "type": "git",
             "url": "https://github.com/elliott828/dsh-plugin-qr-desktop.git",
-            "commit": "6f823d5d5fe1500abc573450803b8974ef2e8026"
+            "commit": "d2ad656d9c125798527e7ec4442a6298b88153ce"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
